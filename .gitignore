@@ -1,0 +1,12 @@
+venv/
+.venv/
+
+.postman/
+
+
+# Postman VS Code Extension Folder
+postman/
+
+# Python Cache
+__pycache__/
+*.py[cod]
