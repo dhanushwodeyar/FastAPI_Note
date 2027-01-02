@@ -110,10 +110,28 @@ async def app(scope,resive,send):
 # SIMPLIFY- WE CAN SIMPLIFY USING THE FRAMEWORKS LIKE - FLASK , DJONGO  and FASTAPI
 # ==================================================================================
 
-from fastappi import FastAPI
+from fastapi import FastAPI
 
 app=FastAPI()
 
 @app.get("/convert")
 def convert_inr_to_usd(amt:float)->float:
     return {"USD":amt/94.5}
+
+
+
+
+# WHAT IS API 
+# Application programming interface. in on eline a doorway (a contract)-you send a request ,
+#  you get a structure answer back- without ever seeing the messy kitchen behind it 
+
+
+# Anatomy of a single API call 
+# https://api.onepercentdeveloper.com/convert?amount=8900 
+
+# 1 - schema -https:// ---> How to talk (secure HTTP)
+# 2 - Host =api.onepercentdeveloper.com ---> which server to reach
+# 3 - path /convert --> which resource or action you wanyt
+# 4 - Query ?amount=8900. ==> The input you pass in(here, the rupees to convert). 
+
+
